@@ -9,6 +9,7 @@
 
 1. 打开浏览器
 2. 前往目标网站
+（拼多多：https://mobile.yangkeduo.com）
 3. 点击搜索栏，跳转至搜索页面
 
 <div align="center">
