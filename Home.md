@@ -1,1 +1,6 @@
-Welcome to the MarketSpider wiki!
+# 感谢您使用MarketSpider!
+本wiki将引导您使用本程序.
+
+## 通知公告
+* 2024/08/11 Version2大版本正在开发中,敬请期待.
+* 2025/03/18 因浏览器保存HAR文件特性已移除，故本程序不再提供拼多多和京喜平台的支持
